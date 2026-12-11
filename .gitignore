@@ -1,1 +1,3 @@
 site/
+# editor/image-editor backup files (Seafile never syncs them)
+*~
